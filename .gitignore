@@ -1,3 +1,5 @@
 public/*
 resources/*
 *.lock
+*.env
+__pycache__/
